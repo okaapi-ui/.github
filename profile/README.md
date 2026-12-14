@@ -15,6 +15,7 @@
 
 - **76 components, 15 of them charts.** Same name and same options in Angular, React and Vue.
 - **One stylesheet.** Every visual decision lives in one CSS file, so a fix there reaches every framework.
+- **Tailwind optional.** `@import '@okaapi-ui/css/ui.css';` works on its own. With Tailwind CSS 4, the kit's tokens become the Tailwind theme.
 - **Accessibility tested on every push.** axe on every docs page in light and dark, keyboard tests in Chromium, Firefox and WebKit, and text contrast measured to 7:1. The [conformance report](https://okaapi.dev/accessibility/conformance/?utm_source=github&utm_medium=referral) goes through WCAG 2.2 criterion by criterion.
 - **Right to left without a second stylesheet.** `dir="rtl"` is enough.
 
